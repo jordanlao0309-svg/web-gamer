@@ -1,0 +1,27 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header';
+import Catalog from '../components/Catalog';
+import Footer from '../components/Footer';
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="generator" content={Astro.generator} />
+    <title>GameZone - Catálogo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+  </head>
+  <body class="font-sans bg-brand-darker text-white">
+    <Header client:load />
+    <main>
+      <Catalog client:load />
+    </main>
+    <Footer client:load />
+  </body>
+</html>
